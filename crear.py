@@ -3,7 +3,7 @@
 # === PUEDES CAMBIAR ESTOS TEXTOS (sin tildes ni eñes) ===
 BIENVENIDA = "Bienvenido a TOS."
 AYUDA = "help print info shutdown reboot"
-INFO = "TOS BETA 1. Licencia MIT. Desarrollado por TGM SOFTWARE. Este OS es aún un experimento, no está optimizado para uso real."
+INFO = "TOS BETA 1. Licencia MIT. Desarrollado por TGM SOFTWARE. Este OS es aun un experimento, no esta optimizado para uso real."
 ERROR = "No conozco ese comando"
 
 # === Desde aqui es el motor de TOS ===
